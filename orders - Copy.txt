@@ -1,0 +1,14 @@
+Order ID:2026032801
+Date:2026-03-28 09:33:54
+- Paneer Pizza(plates=5)
+Total:1400
+Time:19
+Partner:Rahul
+----------------
+Order ID:2026032802
+Date:2026-03-28 09:34:10
+- Schezwan Rice(plates=5)
+Total:800
+Time:10
+Partner:Amit
+----------------
